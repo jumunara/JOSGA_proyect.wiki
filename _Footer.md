@@ -1,1 +1,0 @@
-[Acta_reunión_20210930_Seguimiento Primer Sprint](https://drive.google.com/file/d/1-YBKBmJDhJJ3qR2BKEpQsrUkvSvcix9E/view)
