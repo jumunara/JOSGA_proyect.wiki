@@ -1,3 +1,5 @@
+[Acta_de_reunión_20210924_Cierre Primer Sprint ](https://docs.google.com/document/d/13Z_gLspF5Q0EroK_mGs0kf5YBCamjt_c/edit?usp=sharing&ouid=115925219604544414929&rtpof=true&sd=true)
+
 [Acta_reunión_20210919_Creación del plan Scrum](https://drive.google.com/file/d/1-OYX-s5F3VEy6nBYvzdh8yI8dngJIjCe/view)
 
 [Acta_reunión_20210928_Asignación Roles y Tareas](https://drive.google.com/file/d/1-PIwQ9SpBxPdWZ1aRc_f1w05ymvW6Uk1/view)
