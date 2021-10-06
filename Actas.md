@@ -4,5 +4,6 @@
 
 [Acta_reunión_20210928_Asignación Roles y Tareas](https://drive.google.com/file/d/1-PIwQ9SpBxPdWZ1aRc_f1w05ymvW6Uk1/view)
 
-[Acta_reunión_2021002_asignación de tareas y roles tercer Sprint](https://drive.google.com/file/d/1-YBKBmJDhJJ3qR2BKEpQsrUkvSvcix9E/view)
+[Acta_reunión_20210930_Seguimiento Primer Sprint](https://drive.google.com/file/d/1-YBKBmJDhJJ3qR2BKEpQsrUkvSvcix9E/view)
 
+[Acta_reunión_2021002_asignación de tareas y roles tercer Sprint](https://drive.google.com/file/d/1-aKEJngE9X7XijyEq6--zzm5HjH-KRDC/view?usp=sharing)
