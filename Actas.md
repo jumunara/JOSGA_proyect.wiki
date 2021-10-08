@@ -10,3 +10,4 @@
 
 [Acta_reunión_2021002_asignación de tareas y roles tercer Sprint](https://drive.google.com/file/d/1-aKEJngE9X7XijyEq6--zzm5HjH-KRDC/view?usp=sharing)
 
+[Acta_segundo_seguimiento_sprint3 ](https://drive.google.com/file/d/1-heTXRDloL-Q3Ra9jcK6oggSDNLljHOJ/view?usp=sharing)
