@@ -10,9 +10,9 @@
 
 [Acta_Reunión_2021002_Asignación Roles y Tareas Sprint 3](https://drive.google.com/file/d/1-aKEJngE9X7XijyEq6--zzm5HjH-KRDC/view?usp=sharing)
 
-[Acta_Primer_Seguimiento_sprint 3](https://drive.google.com/file/d/1-q0oJ_GoUlz1mHUAOsYbVM3Hg0GTMBG3/view?usp=sharing)
+[Acta_Reunión_2021005_Primer_Seguimiento_sprint 3](https://drive.google.com/file/d/1-q0oJ_GoUlz1mHUAOsYbVM3Hg0GTMBG3/view?usp=sharing)
 
-[Acta_Segundo_Seguimiento_sprint 3 ](https://drive.google.com/file/d/1-heTXRDloL-Q3Ra9jcK6oggSDNLljHOJ/view?usp=sharing)
+[Acta_Reunión_2021007_Segundo_Seguimiento_sprint 3](https://drive.google.com/file/d/1-heTXRDloL-Q3Ra9jcK6oggSDNLljHOJ/view?usp=sharing)
 
 [Acta_Reunion_20211008_Cierre Sprint 3](https://drive.google.com/file/d/1-35GtifUwwzEo0ZCXoIJPPmjpchnyFeD/view?usp=sharing)
 
