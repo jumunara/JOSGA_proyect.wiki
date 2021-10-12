@@ -6,7 +6,7 @@
 
 [Acta_Reunión_20210930_Seguimiento Sprint 2](https://drive.google.com/file/d/1-YBKBmJDhJJ3qR2BKEpQsrUkvSvcix9E/view)
 
-[Acta_Reunión_20211001_Cierre Sprint 2](https://docs.google.com/document/d/1Z27zLRlmXvcj-uIkvMCr9S_ZDImZIib8uINs4a0FpSI/edit?usp=sharing)
+[Acta_Reunión_20211001_Cierre Sprint 2](https://drive.google.com/file/d/1ehCWHSKqdcSnK7tIyd4EXxVIZbHHcNRe/view?usp=sharing)
 
 [Acta_Reunión_2021002_Asignación Roles y Tareas Sprint 3](https://drive.google.com/file/d/1-aKEJngE9X7XijyEq6--zzm5HjH-KRDC/view?usp=sharing)
 
