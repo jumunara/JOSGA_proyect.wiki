@@ -1,10 +1,11 @@
 
-
 [Acta_Reunión_20210919_Creación del plan Scrum](https://drive.google.com/file/d/1-OYX-s5F3VEy6nBYvzdh8yI8dngJIjCe/view)
 
 [Acta_Reunión_20210924_Cierre Sprint 1](https://drive.google.com/file/d/1W5cul6skc-CxArEjUcQ-dBEQqlHiEja-/view?usp=sharing)
 
 [Acta_Reunión_20210928_Asignación Roles y Tareas Sprint 2](https://drive.google.com/file/d/1-PIwQ9SpBxPdWZ1aRc_f1w05ymvW6Uk1/view)
+
+[Acta_Reunión_20210928_Asignación Roles y Tareas Sprint 2_V2_Actualizada](https://drive.google.com/file/d/1Unqb98Bt9ZnaDIJgwibm-C38tjJhc2-x/view?usp=sharing)
 
 [Acta_Reunión_20210930_Seguimiento Sprint 2](https://drive.google.com/file/d/1-YBKBmJDhJJ3qR2BKEpQsrUkvSvcix9E/view)
 
@@ -21,3 +22,7 @@
 [Acta_Reunion_20211008_Cierre Sprint 3](https://drive.google.com/file/d/1-35GtifUwwzEo0ZCXoIJPPmjpchnyFeD/view?usp=sharing)
 
 [Acta_Reunión_20211011_Asignación Roles y Tareas Sprint 4](https://drive.google.com/file/d/1wVPgoTzCReZ4z2EYN2krcs58GW5tszV0/view?usp=sharing)
+
+[Acta_Reunión_20211012_Primer_Seguimiento_Sprint 4](https://drive.google.com/file/d/14H1YR0S185sfSD0obt9V5IoNwx2peIzy/view?usp=sharing)
+
+[Acta_Reunión_20211014_Segundo_Seguimiento_Sprint 4](https://drive.google.com/file/d/1mPGkHaj8uWxI64DhO4eGGEph73adbhk7/view?usp=sharing)
