@@ -13,7 +13,7 @@
 
 [Acta_Reunión_20211002_Asignación Roles y Tareas Sprint 3](https://drive.google.com/file/d/1-aKEJngE9X7XijyEq6--zzm5HjH-KRDC/view?usp=sharing)
 
-[Acta_Reunión_20211002_Asignación Roles y Tareas Sprint 3 V2_Actualizada](https://drive.google.com/file/d/18xZEl4eSLHFnnRTaaG98dw4pg9Y5nBDU/view?usp=sharing)
+[Acta_Reunión_20211002_Asignación Roles y Tareas Sprint 3_V2_Actualizada](https://drive.google.com/file/d/18xZEl4eSLHFnnRTaaG98dw4pg9Y5nBDU/view?usp=sharing)
 
 [Acta_Reunión_20211005_Primer_Seguimiento_sprint 3](https://drive.google.com/file/d/1-q0oJ_GoUlz1mHUAOsYbVM3Hg0GTMBG3/view?usp=sharing)
 
