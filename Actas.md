@@ -26,3 +26,5 @@
 [Acta_Reunión_20211012_Primer_Seguimiento_Sprint 4](https://drive.google.com/file/d/14H1YR0S185sfSD0obt9V5IoNwx2peIzy/view?usp=sharing)
 
 [Acta_Reunión_20211014_Segundo_Seguimiento_Sprint 4](https://drive.google.com/file/d/1mPGkHaj8uWxI64DhO4eGGEph73adbhk7/view?usp=sharing)
+
+[Acta_Reunion_20211510_Cierre Sprint 4](https://drive.google.com/file/d/1OMv1k3npcY3JCx1j7yvpLTlkO0IhNqlH/view?usp=sharing)
