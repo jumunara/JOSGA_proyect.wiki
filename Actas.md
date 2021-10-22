@@ -29,4 +29,5 @@
 
 [Acta_Reunion_20211510_Cierre Sprint 4](https://drive.google.com/file/d/1OMv1k3npcY3JCx1j7yvpLTlkO0IhNqlH/view?usp=sharing)
 
+
 [Acta_Reunión_20211017_Asignación Roles y Tareas Sprint 5](https://drive.google.com/file/d/1dHr_ifmrbNGD-Pid0nPfQ5RTnJEprxcP/view?usp=sharing)
