@@ -37,4 +37,4 @@
 
 [Acta_Reunion_20211022_Cierre Sprint 5](https://docs.google.com/document/d/1LegSdxAeem6_HdMYZKwH_OZVjFEV4D5P-d6M9I-PSxo/edit?usp=sharing)
 
-[Acta_Reunión_20211024_Asignación Roles y Tareas Sprint 6](https://drive.google.com/file/d/1IMFgO1xWxLUOyqqmN0kC5NhQBfSiJ_Rp/view?usp=sharing)
+[Acta_Reunión_20211024_Asignación Roles y Tareas Sprint 6](https://drive.google.com/file/d/19Mf9LTZgKmhACPnLC3oBgASDia4apngW/view?usp=sharing)
