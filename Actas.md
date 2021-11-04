@@ -43,4 +43,6 @@
 
 [Acta_Reunión_20211028_Segundo_Seguimiento_Sprint 6](https://drive.google.com/file/d/1hmGQNZ8t3agLw6SpB74u8FlTf0FZOG7G/view?usp=sharing)
 
-[Acta_Reunion_20211022_Cierre Sprint 6](https://drive.google.com/file/d/1ywQQnUhH8yvVXkdEuooyVO8hMuuwgs6h/view?usp=sharing)
+[Acta_Reunion_20211029_Cierre Sprint 6](https://drive.google.com/file/d/1ywQQnUhH8yvVXkdEuooyVO8hMuuwgs6h/view?usp=sharing)
+
+[Acta_Reunión_20211101_Asignación Roles y Tareas Sprint 7](https://drive.google.com/file/d/1K2dGSyhPskOUMCfNmqaY29uflxqGSdhl/view?usp=sharing)
