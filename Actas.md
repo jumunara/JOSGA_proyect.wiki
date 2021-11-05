@@ -49,4 +49,4 @@
 
 [Acta_Reunión_20211102_Primer_Seguimiento_Sprint 7](https://drive.google.com/file/d/1oyPmqGqtD1YHexdFl_q-VgN6_0Dozsqv/view?usp=sharing)
 
-[Acta_Reunión_20211104_Segundo_Seguimiento_Sprint 7](https://drive.google.com/file/d/1vmVes8rb0PZVhn-S13OsSSPpOZwVd7Nz/view?usp=sharing)
+[Acta_Reunión_20211104_Segundo_Seguimiento_Sprint 7](https://drive.google.com/file/d/1Ubt2xXrcand1X-A3EMS7gsrEEEBFexWU/view?usp=sharing)
