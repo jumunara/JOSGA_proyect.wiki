@@ -55,7 +55,7 @@
 
 [Acta_de_reunion_20211107_Asignación Roles y Tareas Sprint 8](https://drive.google.com/file/d/10xPqZloUHig6KPu5j5NHvBMb4FN4799e/view?usp=sharing)
 
-[Acta_Reunión_20211109_Primer_Seguimiento_Sprint 8](https://drive.google.com/file/d/17NCreNAVnMD5UPbxLxzRQ5Dk1fnq5bNt/view?usp=sharing)
+[Acta_Reunión_20211109_Primer_Seguimiento_Sprint 8](https://drive.google.com/file/d/1j61H_LP8lTkbQvDg_33MAQVqyt5kcYu5/view?usp=sharing)
 
 [Acta_Reunión_20211111_Segundo_Seguimiento_Sprint 8](https://drive.google.com/file/d/17NCreNAVnMD5UPbxLxzRQ5Dk1fnq5bNt/view?usp=sharing)
 
