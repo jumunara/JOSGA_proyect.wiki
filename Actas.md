@@ -50,3 +50,5 @@
 [Acta_Reunión_20211102_Primer_Seguimiento_Sprint 7](https://drive.google.com/file/d/1oyPmqGqtD1YHexdFl_q-VgN6_0Dozsqv/view?usp=sharing)
 
 [Acta_Reunión_20211104_Segundo_Seguimiento_Sprint 7](https://drive.google.com/file/d/1Ubt2xXrcand1X-A3EMS7gsrEEEBFexWU/view?usp=sharing)
+
+[Acta_Reunión_20211105_Cierre Sprint 7](https://drive.google.com/file/d/1AU7OCj38B-dL8uke6a4PpzoZ0jwHaF5Q/view?usp=sharing)
